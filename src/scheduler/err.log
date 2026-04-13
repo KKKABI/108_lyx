@@ -1,0 +1,7 @@
+[INIT_DLSYM] real_dlsym_ptr=0x7fbce62860f0
+[SELF] dladdr=1 fname=/root/orion/src/cuda_capture/libinttemp.so
+[SELF] handle=0x7fbce6ecc000
+Traceback (most recent call last):
+  File "../../benchmarking/launch_jobs.py", line 146, in <module>
+    with open(args.config_file) as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'config_files/rnet_rnet.json'

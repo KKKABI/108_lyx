@@ -1,0 +1,34 @@
+[
+    {
+		"arch": "resnet50",
+		"kernel_file": "/root/orion/benchmarking/model_kernels/resnet50_32_fb0",
+		"additional_kernel_file": "/root/orion/benchmarking/model_kernels/resnet50_32_fb1",
+        "num_kernels": 922,
+        "additional_num_kernels":1245,
+        "num_iters": 550000,
+		"args": {
+			"model_name": "resnet50",
+			"batchsize": 32,
+            "rps": 0,
+			"uniform": false,
+			"dummy_data": true,
+			"train": true
+		}
+	},
+	{
+		"arch": "resnet50",
+		"kernel_file": "/root/orion/benchmarking/model_kernels/resnet50_4_fwd",
+		"additional_kernel_file": "/root/orion/benchmarking/model_kernels/resnet50_4_fwd",
+        "num_kernels": 228,
+		"additional_num_kernels": 227,
+        "num_iters": 9200,
+		"args": {
+			"model_name": "resnet50",
+			"batchsize": 4,
+            "rps": 15,
+			"uniform": false,
+			"dummy_data": true,
+			"train": false
+		}
+	}
+]
